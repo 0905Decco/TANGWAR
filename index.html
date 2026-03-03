@@ -1,57 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
-    <meta name="description" content="Tangwar Foods - Premium Quality Fresh-Cut Potato Solutions. Farm-fresh fries, wedges, and chips delivered directly to your kitchen.">
-    <meta name="theme-color" content="#F4D03F">
-    <title>Tangwar Foods - Fresh-Cut Potato Solutions</title>
-    <link rel="stylesheet" href="styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Tangwar Foods - Reliable bulk supply of fresh-cut potatoes, fries, and wedges for restaurants, hotels, and caterers in Kenya.">
+    <title>Tangwar Foods | Professional Potato Supply for Hospitality</title>
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Facivon -->
+    <link rel="icon" type="image/svg+xml" href="images/TANGWAR LOGO.svg">
 </head>
+
 <body>
+
     <!-- Navigation -->
     <nav class="navbar">
-        <div class="nav-container">
-            <div class="logo">
-                <a href="#hero">
-                    <img src="images/TANGWAR LOGO TEXT.svg" alt="Tangwar Ventures Logo" class="site-logo">
-                </a>
-            </div>
-            <ul class="nav-menu">
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#mission" class="nav-link">Mission</a></li>
-                <li><a href="#products" class="nav-link">Products</a></li>
-                <li><a href="#team" class="nav-link">Team</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="images/TANGWAR LOGO TEXT.svg" alt="Tangwar Foods">
+            </a>
+
+            <!-- Mobile Hamburger -->
             <div class="hamburger">
                 <span></span>
                 <span></span>
                 <span></span>
             </div>
+
+            <ul class="nav-menu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#products" class="nav-link">Products</a></li>
+                <li><a href="#operations" class="nav-link">Operations</a></li>
+                <li><a href="#sourcing" class="nav-link">Sourcing</a></li>
+            </ul>
+
+            <a href="#contact" class="btn btn-primary nav-cta">Request Quote</a>
         </div>
     </nav>
 
     <!-- Hero Section -->
-    <section id="hero" class="hero">
+    <section id="home" class="hero">
+        <!-- Carousel Background - Controlled by script.js -->
         <div class="hero-carousel">
-            <div class="hero-slide active" style="background-image: url('images/TAN\ 1.webp');"></div>
-            <div class="hero-slide" style="background-image: url('images/TAN\ 2.webp');"></div>
-            <div class="hero-slide" style="background-image: url('images/TAN\ 3.webp');"></div>
-            <div class="hero-slide" style="background-image: url('images/TAN\ 4.webp');"></div>
+            <div class="hero-slide active" style="background-image: url('images/TAN%201.webp');"></div>
+            <div class="hero-slide" style="background-image: url('images/TAN%202.webp');"></div>
+            <div class="hero-slide" style="background-image: url('images/TAN%203.webp');"></div>
+            <div class="hero-slide" style="background-image: url('images/TAN%204.webp');"></div>
         </div>
+
         <div class="hero-overlay"></div>
-        <div class="hero-content">
-            <h1 class="hero-title">Tangwar Foods: Premium Quality Potatoes</h1>
-            <p class="hero-subtext">Farm-fresh fries, wedges, and chips delivered directly to your kitchen. Sourced from trusted Kenyan farmers.</p>
-            <div class="hero-buttons">
-                <a href="#products" class="btn btn-primary">View Products</a>
-                <a href="#contact" class="btn btn-secondary">Contact Us</a>
+
+        <div class="container hero-content">
+            <h1>Reliable Fresh-Cut Potato Supply for Restaurants & Hotels</h1>
+            <p>Streamline your kitchen operations with premium, pre-prepped potato solutions delivered daily via
+                cold-chain logistics.</p>
+
+            <div class="hero-actions">
+                <a href="#contact" class="btn btn-primary" style="margin-right: 1rem;">Get Commercial Pricing</a>
+                <a href="#products" class="btn btn-outline">View Product Catalog</a>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <strong class="count-up" data-target="12" data-suffix="h">0</strong>
+                    <span>Farm to Process</span>
+                </div>
+                <div class="stat-item">
+                    <strong class="count-up" data-target="4" data-suffix="°C">0</strong>
+                    <span>Cold Chain Guarantee</span>
+                </div>
+                <div class="stat-item">
+                    <strong class="count-up" data-target="100" data-suffix="+">0</strong>
+                    <span>Partner Kitchens</span>
+                </div>
             </div>
         </div>
+
+        <!-- Carousel Indicators -->
         <div class="hero-indicators">
             <span class="indicator active" data-slide="0"></span>
             <span class="indicator" data-slide="1"></span>
@@ -60,147 +96,342 @@
         </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="section about-section">
+    <!-- About & Value Proposition -->
+    <section id="about" class="about-section">
         <div class="container">
-            <h2 class="section-title">About Tangwar Ventures</h2>
-            <p class="section-text">
-                Tangwar Ventures Ltd is a Kenyan-based potato value-addition company specializing in high-quality fresh-cut potato products. We work closely with farmers to provide consistent, ready-to-cook fries, wedges, whole potatoes, and lyonnaise cuts for restaurants and households.
-            </p>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <h3>Quality</h3>
-                    <p>Premium products meeting the highest standards</p>
+            <div class="text-center" style="max-width: 800px; margin: 0 auto;">
+                <span class="section-label">Why Tangwar Foods</span>
+                <h2>Engineered for Efficiency</h2>
+                <p style="font-size: 1.1rem; color: var(--text-body);">
+                    We are not just a supplier; we are your prep kitchen's external partner. Tangwar Foods solves the
+                    volatility of the open market by providing standardized, hygiene-certified potato products with
+                    year-round availability.
+                </p>
+            </div>
+
+            <div class="about-grid">
+                <!-- Card 1 -->
+                <div class="value-card">
+                    <div class="icon-box">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <h3>Consistent Quality</h3>
+                    <p>Machine-cut uniformity ensures every fry cooks evenly. No more wastage from irregular manual
+                        peeling.</p>
                 </div>
-                <div class="feature-card">
-                    <h3>Freshness</h3>
-                    <p>Farm-fresh potatoes processed with care</p>
+
+                <!-- Card 2 -->
+                <div class="value-card">
+                    <div class="icon-box">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                    </div>
+                    <h3>Kitchen Efficiency</h3>
+                    <p>Reduce labor costs and prep time. Our vacuum-sealed packs are ready to cook straight from the
+                        bag.</p>
                 </div>
-                <div class="feature-card">
-                    <h3>Farmer Support</h3>
-                    <p>Direct partnerships with local Kenyan farmers</p>
+
+                <!-- Card 3 -->
+                <div class="value-card">
+                    <div class="icon-box">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3" />
+                        </svg>
+                    </div>
+                    <h3>Reliable Supply</h3>
+                    <p>Backed by a network of 500+ contracted farmers, we guarantee bulk availability even during dry
+                        seasons.</p>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <!-- Mission Section -->
-    <section id="mission" class="section mission-section">
-        <div class="mission-overlay"></div>
-        <div class="container">
-            <h2 class="section-title">Our Mission</h2>
-            <p class="mission-text">
-                To empower farmers, simplify restaurant operations, and deliver high-quality potato products using advanced processing and vacuum-packaging technology. We make food preparation faster, cleaner, and more efficient.
-            </p>
         </div>
     </section>
 
     <!-- Products Section -->
-    <section id="products" class="section products-section">
+    <section id="products" class="products-section">
         <div class="container">
-            <h2 class="section-title">Our Product Catalogue</h2>
-            <div class="products-grid">
+            <div class="text-center" style="margin-bottom: 3rem;">
+                <span class="section-label">Our Catalog</span>
+                <h2>Premium Fresh-Cut Solutions</h2>
+            </div>
+
+            <div class="product-grid">
+                <!-- Product 1 -->
                 <div class="product-card">
-                    <div class="product-image">
-                        <img src="images/french fries.jpg" alt="French Fries">
+                    <div class="product-img-wrapper">
+                        <img src="images/french fries.jpg" alt="Premium French Fries">
+                        <div class="product-badge">Best Seller</div>
                     </div>
-                    <h3>French Fries</h3>
-                    <p class="product-description">Raw sliced chips ready for frying. Perfect for restaurants and home kitchens.</p>
-                    <a href="#contact" class="btn btn-product">Order Now</a>
-                </div>
-                <div class="product-card">
-                    <div class="product-image">
-                        <img src="images/potato-wedges.webp" alt="Potato Wedges">
+                    <div class="product-info">
+                        <h3>French Fries (Standard)</h3>
+                        <div class="product-meta">
+                            <span class="meta-item">10mm / 12mm</span>
+                            <span class="meta-item">Chilled</span>
+                        </div>
+                        <p>Golden, crispy frying chips. Available in standard or blanched (par-cooked) options for
+                            faster service.</p>
                     </div>
-                    <h3>Potato Wedges</h3>
-                    <p class="product-description">Fresh-cut wedges ideal for baking or frying. Consistent size and quality.</p>
-                    <a href="#contact" class="btn btn-product">Order Now</a>
                 </div>
+
+                <!-- Product 2 -->
                 <div class="product-card">
-                    <div class="product-image">
-                        <img src="images/potato-wedges.webp" alt="Cubed Potatoes">
+                    <div class="product-img-wrapper">
+                        <img src="images/potato-wedges.webp" alt="Seasoned Wedges">
                     </div>
-                    <h3>Lyonnaise / Cubed Potatoes</h3>
-                    <p class="product-description">Precisely cubed potatoes for stews, roasts, and various culinary applications.</p>
-                    <a href="#contact" class="btn btn-product">Order Now</a>
+                    <div class="product-info">
+                        <h3>Potato Wedges</h3>
+                        <div class="product-meta">
+                            <span class="meta-item">Skin-on / Skin-off</span>
+                        </div>
+                        <p>Rustic wedges perfect for baking or deep frying. Uniformly cut for consistent cooking time.
+                        </p>
+                    </div>
                 </div>
+
+                <!-- Product 3 -->
                 <div class="product-card">
-                    <div class="product-image">
+                    <div class="product-img-wrapper">
                         <img src="images/whole-potatoes.webp" alt="Whole Peeled Potatoes">
                     </div>
-                    <h3>Whole Peeled Potatoes</h3>
-                    <p class="product-description">Fresh whole potatoes, peeled and ready to cook. Convenient and time-saving.</p>
-                    <a href="#contact" class="btn btn-product">Order Now</a>
+                    <div class="product-info">
+                        <h3>Whole Peeled Potatoes</h3>
+                        <div class="product-meta">
+                            <span class="meta-item">100% Usable</span>
+                        </div>
+                        <p>Eliminate peeling time. Fresh whole potatoes ready for boiling, roasting, or mashing.</p>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-img-wrapper">
+                        <img src="images/french fries.jpg" style="filter: hue-rotate(10deg);" alt="Lyonnaise Potatoes">
+                    </div>
+                    <div class="product-info">
+                        <h3>Lyonnaise / Cubes</h3>
+                        <div class="product-meta">
+                            <span class="meta-item">Stew Ready</span>
+                        </div>
+                        <p>Precision-diced potatoes ideal for stews, soups, and breakfast sides.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center" style="margin-top: 3rem;">
+                <a href="#contact" class="btn btn-secondary">Request Custom Specs</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Operations & Safety -->
+    <section id="operations" class="operations-section">
+        <div class="container ops-container">
+            <div class="ops-content">
+                <span class="section-label">Food Safety First</span>
+                <h2>Rigorous Hygiene Standards</h2>
+                <p>We understand that food safety is non-negotiable for hospitality brands. Our facility operates under
+                    strict HACCP-aligned protocols to ensure every batch is safe, clean, and traceable.</p>
+
+                <ul class="specs-list">
+                    <li class="spec-item">
+                        <svg class="check-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                        </svg>
+                        <div>
+                            <strong>Sanitized Processing Environment</strong>
+                            <p style="margin-bottom:0; font-size:0.9rem;">Automated peeling and cutting in a controlled
+                                zone.</p>
+                        </div>
+                    </li>
+                    <li class="spec-item">
+                        <svg class="check-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                        </svg>
+                        <div>
+                            <strong>Vacuum Packaging Technology</strong>
+                            <p style="margin-bottom:0; font-size:0.9rem;">Extends shelf life up to 10 days without
+                                freezing.</p>
+                        </div>
+                    </li>
+                    <li class="spec-item">
+                        <svg class="check-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                        </svg>
+                        <div>
+                            <strong>Cold Chain Logistics</strong>
+                            <p style="margin-bottom:0; font-size:0.9rem;">Refrigerated trucks ensure product stays at
+                                optimal 4°C during transit.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="ops-image">
+                <img src="images/TAN%202.webp" alt="Tangwar Processing Facility">
+            </div>
+        </div>
+    </section>
+
+    <!-- Process / How it Works -->
+    <section class="process-section" style="background-color: var(--bg-white); padding: 80px 0;">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: 3rem;">
+                <span class="section-label">Seamless Logistics</span>
+                <h2>How We Partner With You</h2>
+            </div>
+
+            <div class="process-steps">
+                <!-- Step 1 -->
+                <div class="process-step">
+                    <div class="step-number">01</div>
+                    <h3>Account Setup</h3>
+                    <p>Contact us to set up your commercial account and define your volume requirements.</p>
+                </div>
+
+                <!-- Connector -->
+                <div class="step-connector"></div>
+
+                <!-- Step 2 -->
+                <div class="process-step">
+                    <div class="step-number">02</div>
+                    <h3>Order Placement</h3>
+                    <p>Place orders via WhatsApp or Email before 4 PM for guaranteed next-day production.</p>
+                </div>
+
+                <!-- Connector -->
+                <div class="step-connector"></div>
+
+                <!-- Step 3 -->
+                <div class="process-step">
+                    <div class="step-number">03</div>
+                    <h3>Fresh Processing</h3>
+                    <p>Potatoes are harvested, peeled, and cut overnight in our hygiene-controlled facility.</p>
+                </div>
+
+                <!-- Connector -->
+                <div class="step-connector"></div>
+
+                <!-- Step 4 -->
+                <div class="process-step">
+                    <div class="step-number">04</div>
+                    <h3>Cold Delivery</h3>
+                    <p>Dispatched in refrigerated trucks at 6 AM to arrive at your kitchen before prep time.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Team Section -->
-    <section id="team" class="section team-section">
+    <!-- Sourcing -->
+    <section id="sourcing" class="sourcing-section">
+        <div class="sourcing-overlay"></div>
         <div class="container">
-            <h2 class="section-title">Meet the Team</h2>
-            <div class="team-layout">
-                <div class="team-card team-card-center">
-                    <div class="team-photo">
-                        <img src="images/kipkemboi-maiyo.webp" alt="Kipkemboi Maiyo">
+            <div class="sourcing-content text-center" style="max-width: 800px; margin: 0 auto;">
+                <h2 style="margin-bottom: 1.5rem; color: var(--white);">Supply Security Starts at the Farm</h2>
+                <p style="font-size: 1.125rem; margin-bottom: 2rem; color: rgba(255,255,255,0.9);">
+                    We don't rely on the open market. We manage our own supply chain through direct contracts with over
+                    500 vetted farmers. By providing quality seeds and agronomy support, we ensure a premium raw product
+                    and consistent volumes for your kitchen.
+                </p>
+                <div style="display: flex; justify-content: center; gap: 3rem; margin-top: 3rem; flex-wrap: wrap;">
+                    <div class="stat-item text-center">
+                        <strong class="count-up" data-target="500" data-suffix="+"
+                            style="font-size: 2.5rem; font-weight: 800; color: var(--accent);">0</strong>
+                        <div
+                            style="font-size: 0.875rem; text-transform: uppercase; color: var(--white); margin-top: 0.5rem; font-weight: 600;">
+                            Partner Farmers</div>
                     </div>
-                    <h3>Kipkemboi Maiyo</h3>
-                    <p class="team-role">Director</p>
-                </div>
-                <div class="team-row">
-                    <div class="team-card">
-                        <div class="team-photo">
-                            <div class="photo-placeholder">SK</div>
-                        </div>
-                        <h3>Shadrack Kiprop</h3>
-                        <p class="team-role">Marketing Manager</p>
-                    </div>
-                    <div class="team-card">
-                        <div class="team-photo">
-                            <div class="photo-placeholder">JM</div>
-                        </div>
-                        <h3>Jackson Muriuki</h3>
-                        <p class="team-role">Finance Manager</p>
-                    </div>
-                    <div class="team-card">
-                        <div class="team-photo">
-                            <div class="photo-placeholder">LW</div>
-                        </div>
-                        <h3>Lydia Wangare</h3>
-                        <p class="team-role">Sales Representative</p>
+                    <div class="stat-item text-center">
+                        <strong class="count-up" data-target="100" data-suffix="%"
+                            style="font-size: 2.5rem; font-weight: 800; color: var(--accent);">0</strong>
+                        <div
+                            style="font-size: 0.875rem; text-transform: uppercase; color: var(--white); margin-top: 0.5rem; font-weight: 600;">
+                            Traceable Supply</div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="section contact-section">
+    <!-- Contact & Quote -->
+    <section id="contact" class="contact-section">
         <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <strong>Email:</strong>
-                        <a href="mailto:sales@tangwarfoods.com">sales@tangwarfoods.com</a>
+            <div class="contact-wrapper">
+                <!-- Info Side -->
+                <div class="contact-info-panel">
+                    <h3>Get in Touch</h3>
+                    <p style="margin-bottom: 2rem;">Ready to upgrade your supply chain? Contact our sales team for a
+                        custom quote or sample delivery.</p>
+
+                    <div class="info-row">
+                        <span class="info-label">Sales Hotline / WhatsApp</span>
+                        <div class="info-value">+254 721 278 281</div>
                     </div>
-                    <div class="contact-item">
-                        <strong>Phone:</strong>
-                        <a href="tel:+254721278281">+254 721 278 281</a>
+
+                    <div class="info-row">
+                        <span class="info-label">Email Orders</span>
+                        <div class="info-value">sales@tangwarfoods.com</div>
                     </div>
-                    <div class="contact-item">
-                        <strong>Location:</strong>
-                        <span>Nairobi, Kenya</span>
+
+                    <div class="info-row">
+                        <span class="info-label">Headquarters</span>
+                        <div class="info-value">Nairobi, Kenya</div>
                     </div>
-                    <a href="https://wa.me/254721278281" class="btn btn-whatsapp" target="_blank">WhatsApp Order</a>
+
+                    <a href="https://wa.me/254721278281" class="btn btn-primary"
+                        style="background-color: #25D366; border-color: #25D366; width: 100%;">
+                        Chat on WhatsApp
+                    </a>
                 </div>
+
+                <!-- Form Side -->
                 <form class="contact-form">
-                    <input type="text" placeholder="Your Name" required>
-                    <input type="tel" placeholder="Phone Number" required>
-                    <input type="email" placeholder="Email Address" required>
-                    <textarea placeholder="Your Message" rows="5" required></textarea>
-                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <h3 style="margin-bottom: 1.5rem;">Request Commercial Quote</h3>
+
+                    <div class="form-group">
+                        <label class="form-label">Business Name</label>
+                        <input type="text" name="business_name" id="business_name" class="form-input"
+                            placeholder="Restaurant / Hotel Name" required>
+                    </div>
+
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                        <div class="form-group">
+                            <label class="form-label">Contact Person</label>
+                            <input type="text" name="contact_person" id="contact_person" class="form-input"
+                                placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Phone Number</label>
+                            <input type="tel" name="phone" id="phone" class="form-input" placeholder="+254..." required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" name="email" id="email" class="form-input"
+                            placeholder="purchasing@hotel.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Weekly Volume Estimate (kg)</label>
+                        <select name="volume" id="volume" class="form-select"
+                            style="width: 100%; padding: 12px; border: 1px solid #CBD5E0; border-radius: 4px;">
+                            <option>Less than 100kg</option>
+                            <option>100kg - 500kg</option>
+                            <option>500kg - 1 Tonne</option>
+                            <option>More than 1 Tonne</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Message / Specific Requirements</label>
+                        <textarea name="message" id="message" class="form-textarea" rows="4"
+                            placeholder="Tell us about your needs..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Inquiry</button>
                 </form>
             </div>
         </div>
@@ -209,15 +440,72 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <div class="footer-brand">
-                <img src="images/TANGWAR%20LOGO.svg" alt="Tangwar Foods Logo" class="footer-logo">
-                <p>&copy; 2026 Tangwar Foods — All Rights Reserved</p>
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <img src="images/TANGWAR%20LOGO.svg" alt="Tangwar Foods" style="height: 40px; margin-bottom: 1rem;">
+                    <p>Professional food service supplier specializing in value-added potato products for the
+                        hospitality industry.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="#">French Fries</a></li>
+                        <li><a href="#">Potato Wedges</a></li>
+                        <li><a href="#">Whole Peeled</a></li>
+                        <li><a href="#">Lyonnaise</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#operations">Food Safety</a></li>
+                        <li><a href="#sourcing">Farm Network</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Supply</a></li>
+                        <li><a href="#">HACCP Compliance</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Tangwar Ventures Ltd. All Rights Reserved.</p>
             </div>
         </div>
     </footer>
 
-    <!-- Scripts - Load at end of body for better performance -->
+    <!-- Smooth Scroll Script -->
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Simple Navbar Scroll Effect
+        window.addEventListener('scroll', function () {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.style.boxShadow = '0 4px 6px -1px rgba(0,0,0,0.1)';
+            } else {
+                navbar.style.boxShadow = '0 1px 3px rgba(0,0,0,0.12)';
+            }
+        });
+    </script>
+    <!-- External Script -->
     <script src="script.js"></script>
 </body>
-</html>
 
+</html>

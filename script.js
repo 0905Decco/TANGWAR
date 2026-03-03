@@ -4,7 +4,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         e.preventDefault();
         const targetId = this.getAttribute('href');
         if (targetId === '#') return;
-        
+
         const targetSection = document.querySelector(targetId);
         if (targetSection) {
             const offsetTop = targetSection.offsetTop - 80; // Account for fixed navbar
@@ -12,7 +12,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
                 top: offsetTop,
                 behavior: 'smooth'
             });
-            
+
             // Close mobile menu if open
             const navMenu = document.querySelector('.nav-menu');
             navMenu.classList.remove('active');
@@ -27,7 +27,7 @@ const navMenu = document.querySelector('.nav-menu');
 if (hamburger) {
     hamburger.addEventListener('click', () => {
         navMenu.classList.toggle('active');
-        
+
         // Animate hamburger
         const spans = hamburger.querySelectorAll('span');
         if (navMenu.classList.contains('active')) {
@@ -67,13 +67,13 @@ const navbar = document.querySelector('.navbar');
 
 window.addEventListener('scroll', () => {
     const currentScroll = window.pageYOffset;
-    
+
     if (currentScroll > 100) {
         navbar.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.15)';
     } else {
         navbar.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.1)';
     }
-    
+
     lastScroll = currentScroll;
 });
 
@@ -82,24 +82,27 @@ const contactForm = document.querySelector('.contact-form');
 if (contactForm) {
     contactForm.addEventListener('submit', (e) => {
         e.preventDefault();
-        
-        // Get form data
-        const formData = new FormData(contactForm);
-        const name = contactForm.querySelector('input[type="text"]').value;
-        const phone = contactForm.querySelector('input[type="tel"]').value;
-        const email = contactForm.querySelector('input[type="email"]').value;
-        const message = contactForm.querySelector('textarea').value;
-        
-        // Create WhatsApp message
-        const whatsappMessage = `Hello! I'm ${name}.\n\nPhone: ${phone}\nEmail: ${email}\n\nMessage: ${message}`;
-        const whatsappUrl = `https://wa.me/254721278281?text=${encodeURIComponent(whatsappMessage)}`;
-        
+
+        // Get form data using IDs
+        const businessName = document.getElementById('business_name').value;
+        const contactPerson = document.getElementById('contact_person').value;
+        const phone = document.getElementById('phone').value;
+        const email = document.getElementById('email').value;
+        const volume = document.getElementById('volume').value;
+        const message = document.getElementById('message').value;
+
+        // Create WhatsApp message with B2B details
+        const whatsappMessage = `*New Quote Request*\n\n*Business:* ${businessName}\n*Contact:* ${contactPerson}\n*Phone:* ${phone}\n*Email:* ${email}\n*Volume:* ${volume}\n\n*Message:* ${message}`;
+
+        // Use api.whatsapp.com which handles desktop apps better than wa.me
+        const whatsappUrl = `https://api.whatsapp.com/send?phone=254721278281&text=${encodeURIComponent(whatsappMessage)}`;
+
         // Open WhatsApp
         window.open(whatsappUrl, '_blank');
-        
+
         // Show success message (optional)
-        alert('Thank you for your message! We will contact you soon.');
-        
+        // alert('Redirecting to WhatsApp to complete your quote request...');
+
         // Reset form
         contactForm.reset();
     });
@@ -111,7 +114,7 @@ const navLinks = document.querySelectorAll('.nav-link');
 
 window.addEventListener('scroll', () => {
     let current = '';
-    
+
     sections.forEach(section => {
         const sectionTop = section.offsetTop;
         const sectionHeight = section.clientHeight;
@@ -119,7 +122,7 @@ window.addEventListener('scroll', () => {
             current = section.getAttribute('id');
         }
     });
-    
+
     navLinks.forEach(link => {
         link.classList.remove('active');
         if (link.getAttribute('href') === `#${current}`) {
@@ -151,7 +154,7 @@ document.querySelectorAll('.feature-card, .product-card, .team-card').forEach(ca
 });
 
 // Hero Carousel Functionality - Initialize after DOM is loaded
-document.addEventListener('DOMContentLoaded', function() {
+document.addEventListener('DOMContentLoaded', function () {
     const heroSlides = document.querySelectorAll('.hero-slide');
     const indicators = document.querySelectorAll('.indicator');
     let currentSlide = 0;
@@ -161,7 +164,7 @@ document.addEventListener('DOMContentLoaded', function() {
         // Remove active class from all slides and indicators
         heroSlides.forEach(slide => slide.classList.remove('active'));
         indicators.forEach(indicator => indicator.classList.remove('active'));
-        
+
         // Add active class to current slide and indicator
         if (heroSlides[index]) {
             heroSlides[index].classList.add('active');
@@ -195,24 +198,58 @@ document.addEventListener('DOMContentLoaded', function() {
     if (heroSlides.length > 0 && indicators.length > 0) {
         // Set initial slide
         showSlide(0);
-        
+
         // Start automatic carousel
         startCarousel();
-        
+
         // Pause on hover
         const heroSection = document.querySelector('.hero');
         if (heroSection) {
             heroSection.addEventListener('mouseenter', stopCarousel);
             heroSection.addEventListener('mouseleave', startCarousel);
         }
-        
+
         // Indicator click functionality
         indicators.forEach((indicator, index) => {
-            indicator.addEventListener('click', function() {
+            indicator.addEventListener('click', function () {
                 showSlide(index);
                 stopCarousel();
                 startCarousel(); // Restart timer
             });
         });
     }
+});
+
+// Count-up Animation for Statistics
+const countUpObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            const el = entry.target;
+            const target = parseInt(el.getAttribute('data-target'));
+            const suffix = el.getAttribute('data-suffix');
+            const duration = 2000; // 2 seconds
+            const stepTime = 20; // Update every 20ms
+            const steps = duration / stepTime;
+            const increment = target / steps;
+            let current = 0;
+
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    el.innerText = target + suffix;
+                    clearInterval(timer);
+                } else {
+                    el.innerText = Math.floor(current) + suffix;
+                }
+            }, stepTime);
+
+            observer.unobserve(el); // Only run once
+        }
+    });
+}, {
+    threshold: 0.5
+});
+
+document.querySelectorAll('.count-up').forEach(el => {
+    countUpObserver.observe(el);
 });
